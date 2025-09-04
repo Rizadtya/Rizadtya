@@ -1,0 +1,95 @@
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+
+.video-card {
+  background: #fff;
+  border-radius: 16px;  
+  box-shadow: 0 8px 30px rgba(2,8,23,.08);
+  overflow: hidden
+}
+
+
+.video-wrap {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+  background: #000;
+}
+
+.video-wrap iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+
+.section-title {
+  font-size: 1.5rem;
+  margin: 18px 0 6px;
+}
+
+.link-like {
+  color: #1769ff;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.layanan-item {
+    background: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.multi-page {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.multi-page h2 {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+.multi-page h2 span {
+  color: #1769ff;
+}
+
+.multi-page p {
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.multi-page .link-page {
+  color: #1769ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.multi-page .link-page:hover {
+  text-decoration: underline;
+}
+.footer {
+  background-color: #f1f1f1;   /* warna latar abu-abu muda */
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 40px;
+  border-top: 1px solid #ddd;
+}
+
