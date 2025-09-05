@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+
+{% block title %}home - rizky{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <h2>selamat datang di website saya</h2>
+    <p>halo! saya rizky aditya rachman kelas xi rpl2</p>
+    <a href="{{ url_for('frontend.about') }}" class="cta-button">kenali saya lebih jauh</a>
+  </div>
+</section>
+{% endblock %}

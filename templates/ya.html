@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}tutor{% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style1.css') }}">
+
+<main class="container">
+  <h1 class="page-title">tutor</h1>
+  
+  <section class="video-section">
+    <div class="video-card">
+      <div class="video-wrap">
+        <iframe 
+          src="https://www.youtube.com/embed/6Thyx9e1dqQ"
+          title="cara membuat akun Fesnuk"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+      <div class="video-info">
+        <h2 class="video-title">cara membuat akun facebook</h2>
+        <p class="video-description">
+          <a class="link-style" href="#">Video cara membuat akun Fesnuk</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="video-section">
+    <div class="video-card">
+      <div class="video-wrap">
+        <iframe 
+          src="https://www.youtube.com/embed/gh374y7qd9E"
+          title="cara membuat tempe"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+          loading="lazy">
+        </iframe>
+      </div>
+      <div class="video-info">
+        <h2 class="video-title">cara membuat tempe</h2>
+        <p class="video-description">
+          <a class="link-style" href="#">tentang cara pembuatan tempe saat saya kelas 3 SMP</a>
+        </p>
+      </div>
+    </div>
+  </section>
+</main>
+{% endblock %}
