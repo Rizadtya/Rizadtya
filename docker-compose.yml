@@ -1,0 +1,7 @@
+version: "3.9"
+services:
+  rizki:
+    build: .
+    ports:
+      - "7020:7020"
+    restart: always

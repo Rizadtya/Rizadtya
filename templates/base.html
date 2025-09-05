@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% block title %}rizky aditya rachman{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>rizky aditya rachman</h1>
+      <nav>
+        <ul>
+          <li><a href="{{ url_for('frontend.home') }}">home</a></li>
+          <li><a href="{{ url_for('frontend.about') }}">about me</a></li>
+          <li><a href="{{ url_for('frontend.project') }}">my project</a></li>
+          <li><a href="{{ url_for('frontend.contact') }}">contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 multiple page rizky. all rights reserved.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}about me{% endblock %}
+
+{% block content %}
+<section id="aboutme">
+  <div class="container">
+    <h3>About Me</h3>
+    <p>Hello, my name is Rizky Aditya Rachman, I am 16 years old, born on March 13, 2009. I used to attend elementary school at SDN Pondok Kacang Barat 3, then continued my studies at SMPN 14 South Tangerang, and now I am studying at SMKN 6 South Tangerang City. My hobbies are playing games, listening to music, and reading books.</p>
+  </div>
+</section>
+
+<section id="myfriend">
+  <div class="container">
+    <h3>This is me.</h3>
+    <div class="layanan-list">
+      <div class="layanan-item">
+
+        <img src="{{ url_for('static', filename='img/ryzkid.jpg') }}">
+        <ol><li>This is me when I was under 5 years old</li></ol>
+        <img src="{{ url_for('static', filename='img/ryzbig.jpg') }}">
+        <ol><li>This is me when I was under 5 years old</li></ol>
+
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

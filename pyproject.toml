@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "rizki"
+version = "0.1.0"
+description = "lol"
+packages = [{ include = "cock" }]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+quart = "^0.19.6"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

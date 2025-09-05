@@ -291,3 +291,16 @@ section h3::after {
         height: 300px;
     }
 }
+
+.footer {
+  background-color: #f8fafc;
+  text-align: center;
+
+  padding: 24px 15px;
+  font-size: 0.9rem;
+  color: #64748b;
+  
+  margin-top: 48px;
+  border-top: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
